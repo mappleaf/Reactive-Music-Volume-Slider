@@ -1,0 +1,4 @@
+{
+  "options.rmvs.reactive_music_volume": "Reactive Music Volume",
+  "options.rmvs.reactive_music_volume.tooltip": "Additional Reactive Music gain, up to 300%. Peaks are limited for safety."
+}

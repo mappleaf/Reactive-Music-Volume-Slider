@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mappleaf.rmvs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "OptionsSubScreenAccessor",
+    "SoundOptionsScreenMixin",
+    "JavaSoundAudioDeviceMixin",
+    "PlayerThreadGainMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

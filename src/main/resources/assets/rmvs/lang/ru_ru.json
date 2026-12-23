@@ -1,0 +1,4 @@
+{
+  "options.rmvs.reactive_music_volume": "Громкость Reactive Music",
+  "options.rmvs.reactive_music_volume.tooltip": "Дополнительное усиление Reactive Music до 300%; пики ограничиваются для защиты от резких скачков."
+}
